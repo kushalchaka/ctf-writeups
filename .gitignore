@@ -1,0 +1,16 @@
+# Local runs and debugger output
+core
+core.*
+.gdb_history
+*.bin
+*.o
+*.gpr
+*.rep/
+__pycache__/
+.venv/
+
+# Local challenge material
+*.zip
+flags.txt
+chat_history.json
+.env
